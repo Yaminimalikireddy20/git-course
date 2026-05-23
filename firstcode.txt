@@ -2,3 +2,5 @@ hello world !!!
 
 take input form user
 add the values git diff
+
+submit data to the database
