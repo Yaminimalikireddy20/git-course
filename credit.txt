@@ -1,0 +1,2 @@
+name = yamini
+pwd = yamini 
